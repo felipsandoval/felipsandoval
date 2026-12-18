@@ -2,7 +2,7 @@
 
 📍 **Madrid ↔ Remote** | ⚙️ **Systems Engineer** | 🤖 **Automation, AI & Design Workflows**
 
-I'm passionate about **AI, AI agents, and technology in general**. I build practical software solutions, automate everything I can, and turn complex workflows into clean, reliable tools. Always open to collaborating on interesting projects and taking on select client work.
+I'm passionate about **AI, AI agents, and technology in general**. I build practical software solutions, automate everything I can, and turn complex workflows into clean, reliable tools. Always open to collaborate.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -14,7 +14,7 @@ I'm passionate about **AI, AI agents, and technology in general**. I build pract
 
 ## Featured Projects
 
-- 📅 **[CronStreet](https://cronstreet.felipsandoval.com/)** ([repo](https://github.com/felipsandoval/cronstreet-web)) — Bilingual (EN/ES) web app that turns your equity portfolio into a dedicated Google Calendar, tracking upcoming earnings dates weighted by allocation with dry-run diff previews and instant sync.
+- 📅 **[CronStreet](https://cronstreet.felipsandoval.com/)** ([repo](https://github.com/felipsandoval/cronstreet-web)) — Bilingual (EN/ES) web app that turns your portfolio into a dedicated Google Calendar, tracking upcoming earnings dates weighted by allocation with dry-run diff previews and instant sync.
 - 🧩 **[Duplicate Scripts (Scratch)](https://github.com/felipsandoval/duplicatescripts-scratch)** — Static analysis tool for `.sb3` Scratch projects that extracts sprite attributes and applies clustering algorithms to detect intra-sprite and project-wide code duplication.
 
 ## What I'm Doing
