@@ -14,7 +14,7 @@ I'm passionate about **AI, AI agents, and technology in general**. I build pract
 
 ## Featured Projects
 
-- 📅 **[CronStreet](https://cronstreet.felipsandoval.com/)** ([repo](https://github.com/felipsandoval/cronstreet-web)) — Bilingual (EN/ES) web app that turns your portfolio into a dedicated Google Calendar, tracking upcoming earnings dates weighted by allocation with dry-run diff previews and instant sync.
+- 📅 **[CronStreet](https://cronstreet.felipsandoval.com/)** ([repo](https://github.com/felipsandoval/cronstreet-web)) — Bilingual (EN/ES) web app that turns your portfolio into a dedicated Google Calendar, tracking upcoming earnings dates weighted by allocation. Instant sync.
 - 🧩 **[Duplicate Scripts (Scratch)](https://github.com/felipsandoval/duplicatescripts-scratch)** — Static analysis tool for `.sb3` Scratch projects that extracts sprite attributes and applies clustering algorithms to detect intra-sprite and project-wide code duplication.
 
 ## What I'm Doing
@@ -29,6 +29,7 @@ I'm passionate about **AI, AI agents, and technology in general**. I build pract
 [![Website](https://img.shields.io/badge/-felipsandoval.com-111111?style=flat-square&logo=google-chrome&logoColor=white)](https://www.felipsandoval.com)
 [![LinkedIn](https://img.shields.io/badge/-Felipe_Sandoval-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipesandovalsibada)
 [![Email](https://img.shields.io/badge/-hola@felipsandoval.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hola@felipsandoval.com)
+[![X](https://img.shields.io/badge/-@felipsandovalx-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/felipsandovalx)
 [![GitHub](https://img.shields.io/badge/-@felipsandoval-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/felipsandoval)
 
 ---
@@ -73,4 +74,5 @@ contact:
   email: hola@felipsandoval.com
   website: https://www.felipsandoval.com
   linkedin: https://www.linkedin.com/in/felipesandovalsibada
+  x: https://x.com/felipsandovalx
 -->
