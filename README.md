@@ -1,3 +1,76 @@
-👋 hey, i’m a systems engineer with big love for tech currently diving deeper into automation systems, ai, and design workflows.
+# Hey, I'm Felipe 👋
 
-say hi, poke around at [my website](https://www.felipsandoval.com) or connect via [linkedin](https://www.linkedin.com/in/felipesandovalsibada).
+📍 **Madrid ↔ Remote** | ⚙️ **Systems Engineer** | 🤖 **Automation, AI & Design Workflows**
+
+I'm passionate about **AI, AI agents, and technology in general**. I build practical software solutions, automate everything I can, and turn complex workflows into clean, reliable tools. Always open to collaborating on interesting projects and taking on select client work.
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+
+## Featured Projects
+
+- 📅 **[CronStreet](https://cronstreet.felipsandoval.com/)** ([repo](https://github.com/felipsandoval/cronstreet-web)) — Bilingual (EN/ES) web app that turns your equity portfolio into a dedicated Google Calendar, tracking upcoming earnings dates weighted by allocation with dry-run diff previews and instant sync.
+- 🧩 **[Duplicate Scripts (Scratch)](https://github.com/felipsandoval/duplicatescripts-scratch)** — Static analysis tool for `.sb3` Scratch projects that extracts sprite attributes and applies clustering algorithms to detect intra-sprite and project-wide code duplication.
+
+## What I'm Doing
+
+- **Exploring AI & agents** — Building with LLMs, autonomous agents, and AI-assisted workflows.
+- **Automating life & workflows** — Writing scripts and integrations to eliminate repetitive work.
+- **Shipping practical products** — Turning real-world problems into focused web apps and developer tools.
+- **Collaborating & consulting** — Partnering with builders, teams, and clients to design and ship scalable systems.
+
+## Connect
+
+[![Website](https://img.shields.io/badge/-felipsandoval.com-111111?style=flat-square&logo=google-chrome&logoColor=white)](https://www.felipsandoval.com)
+[![LinkedIn](https://img.shields.io/badge/-Felipe_Sandoval-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipesandovalsibada)
+[![Email](https://img.shields.io/badge/-hola@felipsandoval.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hola@felipsandoval.com)
+[![GitHub](https://img.shields.io/badge/-@felipsandoval-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/felipsandoval)
+
+---
+
+### Philosophy
+
+> "Automate the repeatable. Simplify the complex. Ship solutions that get used." All with beautiful interfaces.
+>
+> Read more about how I build and work in [VISION.md](./VISION.md).
+
+<details>
+<summary>Quick Facts</summary>
+
+- Based in **Madrid**, working **Remote**
+- Languages: **Spanish** (native), **English**, and *ein bisschen* **German**
+- I'm a **music** passionate
+- Focused on **MCP**, **AI Workflows**, and **Full-Stack Engineering**
+- Open to **open-source collaboration** and **select client projects**
+- Reach me anytime at **hola@felipsandoval.com**
+
+</details>
+
+<!--
+LLM_CONTEXT:
+name: Felipe Sandoval
+github: @felipsandoval
+location: Madrid, Spain (Remote)
+role: Systems Engineer | Automation, AI & Design Workflows
+languages: [TypeScript, JavaScript, Python, Node.js, Ruby, PHP, Go]
+spoken_languages: [Spanish (Native), English, German (Basic / ein bisschen)]
+featured_projects:
+  - name: CronStreet
+    url: https://cronstreet.felipsandoval.com/
+    repo: https://github.com/felipsandoval/cronstreet-web
+    summary: Bilingual (EN/ES) web app that syncs portfolio-weighted earnings dates into a dedicated Google Calendar with dry-run diff previews.
+  - name: Duplicate Scripts (Scratch)
+    repo: https://github.com/felipsandoval/duplicatescripts-scratch
+    summary: Analyzes .sb3 Scratch projects using clustering to detect intra-sprite and project-wide code duplication.
+interests: [AI, AI Agents, Technology, Automation, Music]
+availability: Open to collaboration on new projects, automation consulting, and select client work.
+contact:
+  email: hola@felipsandoval.com
+  website: https://www.felipsandoval.com
+  linkedin: https://www.linkedin.com/in/felipesandovalsibada
+-->
