@@ -14,14 +14,14 @@ I'm passionate about **AI, AI agents, and technology in general**. I build pract
 
 ## Featured Projects
 
-- 📅 **[CronStreet](https://cronstreet.felipsandoval.com/)** ([repo](https://github.com/felipsandoval/cronstreet-web)) — Bilingual (EN/ES) web app that turns your portfolio into a dedicated Google Calendar, tracking upcoming earnings dates weighted by allocation. Instant sync.
-- 🧩 **[Duplicate Scripts (Scratch)](https://github.com/felipsandoval/duplicatescripts-scratch)** — Static analysis tool for `.sb3` Scratch projects that extracts sprite attributes and applies clustering algorithms to detect intra-sprite and project-wide code duplication.
+- 📅 **[CronStreet](https://cronstreet.felipsandoval.com/)** ([repo](https://github.com/felipsandoval/cronstreet-web)) — web app that turns your portfolio into a dedicated Google Calendar, tracking upcoming earnings dates weighted by allocation. Also, provides instant sync with FOMC dates.
+- 🧩 **[Duplicate Scripts (Scratch)](https://github.com/felipsandoval/duplicatescripts-scratch)** — Static analysis tool for `.sb3` Scratch projects that extracts sprite attributes and applies clustering algorithms to detect intra-sprite and project-wide code duplication. Useful for educators and students to maintain code quality and avoid code duplication.
 
 ## What I'm Doing
 
-- **Exploring AI & agents** — Building with LLMs, autonomous agents, and AI-assisted workflows.
+- **Exploring AI & agents** — Building with LLMs, using agents, and using AI to build solid architectures.
 - **Automating life & workflows** — Writing scripts and integrations to eliminate repetitive work.
-- **Shipping practical products** — Turning real-world problems into focused web apps and developer tools.
+- **Shipping practical products** — Turning real-world problems into web apps, plugins or developer tools.
 - **Collaborating & consulting** — Partnering with builders, teams, and clients to design and ship scalable systems.
 
 ## Connect
@@ -36,7 +36,7 @@ I'm passionate about **AI, AI agents, and technology in general**. I build pract
 
 ### Philosophy
 
-> "Automate the repeatable. Simplify the complex. Ship solutions that get used." All with beautiful interfaces.
+> "Automate the repeatable. Simplify the complex. Ship solutions that get used. Always with beautiful interfaces."
 >
 > Read more about how I build and work in [VISION.md](./VISION.md).
 
@@ -45,9 +45,12 @@ I'm passionate about **AI, AI agents, and technology in general**. I build pract
 
 - Based in **Madrid**, working **Remote**
 - Languages: **Spanish** (native), **English**, and *ein bisschen* **German**
-- I'm a **music** passionate
-- Focused on **MCP**, **AI Workflows**, and **Full-Stack Engineering**
-- Open to **open-source collaboration** and **select client projects**
+- Passionate about **music** and **design** (completed the **Google UX Design Professional Certificate**)
+- Big **foodie** who loves eating well. I share restaurant experiences on Instagram at [@lossibareats](https://www.instagram.com/lossibareats/)
+- Love **investing** and reading about how companies operate in the real world
+- Lately fascinated by **commercial rocket manufacturing** and **space telecommunications**
+- Focused on **MCP**, **AI**, and **Technology**
+- Open to **collaborate** and **select client projects**
 - Reach me anytime at **hola@felipsandoval.com**
 
 </details>
